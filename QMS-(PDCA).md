@@ -18,7 +18,7 @@
 
 **3. Процессная модель "Как стало":**
 
-![image](https://user-images.githubusercontent.com/58007823/195037669-56172201-df35-4f3b-941e-1404db9c784b.png)
+![image](https://user-images.githubusercontent.com/58007823/195042359-f4b4155f-6f59-4fb8-a081-d4f878705348.png)
 
 Автоматизация процесса управления очередью в ресторане дает массу преимуществ:
 
